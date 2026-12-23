@@ -1,0 +1,801 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>大诗瑶_古风国潮生活方式_原创文创与东方美学</title>
+<meta name="description" content="大诗瑶是专注东方美学的原创国潮品牌，以古风文创、新中式生活方式与诗意内容为核心，定期发布新品、灵感与线下雅集资讯。">
+<meta name="keywords" content="大诗瑶,古风文创,东方美学,新中式生活方式,国潮品牌,诗意生活,原创文创">
+<meta name="author" content="大诗瑶">
+<meta name="theme-color" content="#2b3a55">
+<link rel="canonical" href="https://www.dashiyao.example/">
+<meta property="og:title" content="大诗瑶_古风国潮生活方式_原创文创与东方美学">
+<meta property="og:description" content="大诗瑶是专注东方美学的原创国潮品牌，以古风文创、新中式生活方式与诗意内容为核心。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "大诗瑶",
+  "alternateName": "DaShiYao",
+  "slogan": "以诗入器，以瑶养心",
+  "description": "大诗瑶是一个专注东方美学与诗意生活的原创国潮品牌，围绕古风文创、新中式家居与雅集活动展开内容与产品创作。",
+  "url": "https://www.dashiyao.example/",
+  "foundingDate": "2016-05-18",
+  "areaServed": "中国",
+  "sameAs": [
+    "https://weibo.example/dashiyao",
+    "https://xiaohongshu.example/dashiyao"
+  ],
+  "makesOffer": [
+    {"@type": "Offer", "itemOffered": {"@type": "Product", "name": "瑶光海棠线香礼盒"}},
+    {"@type": "Offer", "itemOffered": {"@type": "Product", "name": "诗帖手账·二十四节气"}}
+  ]
+}
+</script>
+<style>
+:root{
+  --ink:#1b2437;
+  --ink-2:#2b3a55;
+  --jade:#2f7a6e;
+  --jade-2:#3f9a8a;
+  --rouge:#b34a4a;
+  --gold:#c9a24b;
+  --paper:#f4f2ec;
+  --paper-2:#eae7de;
+  --muted:#5d6474;
+  --line:#d8d3c6;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 28px rgba(27,36,55,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"Noto Serif SC","Songti SC","STSong","Source Han Serif SC",Georgia,serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.85;
+  font-size:clamp(15px,.55vw + 14px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--jade);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--rouge);}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;font-weight:700;}
+h1{font-size:clamp(1.9rem,4.4vw,3.1rem);letter-spacing:.04em;}
+h2{font-size:clamp(1.4rem,2.6vw,2rem);}
+h3{font-size:clamp(1.1rem,1.6vw,1.3rem);}
+p{margin:0 0 1em;}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 clamp(16px,4vw,32px);}
+.section{padding:clamp(48px,7vw,96px) 0;}
+.section-head{margin-bottom:clamp(24px,4vw,44px);}
+.section-head .kicker{display:inline-block;font-size:.8rem;letter-spacing:.28em;color:var(--jade);border-bottom:1px solid var(--jade);padding-bottom:4px;margin-bottom:12px;}
+.lead{color:var(--muted);font-size:1.02em;max-width:62ch;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,242,236,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-row{display:flex;align-items:center;justify-content:space-between;gap:16px;height:66px;}
+.logo{font-size:1.34rem;font-weight:700;letter-spacing:.18em;color:var(--ink);}
+.logo span{color:var(--rouge);}
+.nav-toggle{
+  display:none;background:transparent;border:1px solid var(--line);border-radius:10px;
+  padding:8px 12px;color:var(--ink);font-size:.85rem;cursor:pointer;font-family:inherit;
+}
+nav.primary ul{display:flex;gap:clamp(10px,2vw,26px);list-style:none;margin:0;padding:0;}
+nav.primary a{font-size:.94rem;color:var(--ink-2);padding:6px 2px;border-bottom:2px solid transparent;transition:.25s;}
+nav.primary a:hover,nav.primary a:focus-visible{color:var(--rouge);border-bottom-color:var(--rouge);}
+.search-box{display:flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:999px;padding:4px 8px 4px 14px;background:var(--white);}
+.search-box input{border:none;outline:none;background:transparent;font-family:inherit;font-size:.88rem;width:clamp(70px,12vw,140px);color:var(--ink);}
+.search-box button{border:none;background:var(--jade);color:#fff;border-radius:999px;padding:5px 12px;font-family:inherit;font-size:.8rem;cursor:pointer;}
+.search-box button:hover{background:var(--jade-2);}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(135deg,#2b3a55 0%,#1b2437 55%,#2f7a6e 140%);color:#f4f2ec;}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 78% 22%,rgba(201,162,75,.28),transparent 55%);pointer-events:none;}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(24px,5vw,56px);align-items:center;padding-top:clamp(48px,8vw,96px);padding-bottom:clamp(48px,8vw,96px);}
+.hero .tag{display:inline-block;font-size:.78rem;letter-spacing:.3em;color:var(--gold);border:1px solid rgba(201,162,75,.55);border-radius:999px;padding:4px 14px;margin-bottom:20px;}
+.hero p{color:#d7d3c8;max-width:52ch;}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px;}
+.btn{display:inline-block;padding:11px 26px;border-radius:999px;font-size:.92rem;border:1px solid transparent;transition:.25s;cursor:pointer;font-family:inherit;}
+.btn-primary{background:var(--gold);color:#1b2437;font-weight:700;}
+.btn-primary:hover{background:#e0ba66;color:#1b2437;}
+.btn-ghost{border-color:rgba(244,242,236,.45);color:#f4f2ec;}
+.btn-ghost:hover{background:rgba(244,242,236,.12);color:#fff;}
+.hero-art{border-radius:var(--radius);overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.35);border:1px solid rgba(244,242,236,.18);}
+.hero-stats{display:flex;flex-wrap:wrap;gap:clamp(18px,3vw,40px);margin-top:34px;}
+.hero-stats div{min-width:96px;}
+.hero-stats strong{display:block;font-size:1.55rem;color:var(--gold);line-height:1.2;}
+.hero-stats span{font-size:.8rem;color:#b9b5aa;letter-spacing:.08em;}
+
+/* chips */
+.chip-row{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px;}
+.chip{
+  border:1px solid var(--line);background:var(--white);color:var(--ink-2);
+  padding:7px 18px;border-radius:999px;font-size:.86rem;cursor:pointer;font-family:inherit;transition:.22s;
+}
+.chip:hover{border-color:var(--jade);color:var(--jade);}
+.chip.active{background:var(--jade);border-color:var(--jade);color:#fff;}
+.filter-note{font-size:.84rem;color:var(--muted);margin-bottom:18px;min-height:1.4em;}
+
+/* cards */
+.grid{display:grid;gap:clamp(18px,2.4vw,28px);}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#c9c2b0;}
+.card-media{aspect-ratio:16/10;overflow:hidden;background:var(--paper-2);}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s;}
+.card:hover .card-media img{transform:scale(1.06);}
+.card-body{padding:clamp(16px,2vw,22px);display:flex;flex-direction:column;gap:10px;flex:1;}
+.card-meta{font-size:.76rem;letter-spacing:.14em;color:var(--jade);}
+.card h3{margin:0;}
+.card p{font-size:.93rem;color:var(--muted);margin:0;}
+.card-actions{display:flex;align-items:center;gap:14px;margin-top:auto;padding-top:10px;border-top:1px dashed var(--line);}
+.act{background:transparent;border:none;font-family:inherit;font-size:.84rem;color:var(--muted);cursor:pointer;display:inline-flex;align-items:center;gap:6px;padding:4px 2px;transition:.2s;}
+.act:hover{color:var(--rouge);}
+.act.liked{color:var(--rouge);font-weight:700;}
+.act.saved{color:var(--gold);font-weight:700;}
+
+/* story */
+.story{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,64px);align-items:center;}
+.story img{border-radius:var(--radius);box-shadow:var(--shadow);}
+.fact-list{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:12px;}
+.fact-list li{display:flex;gap:12px;font-size:.94rem;color:var(--muted);}
+.fact-list b{color:var(--ink);min-width:92px;}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;position:relative;}
+.timeline::before{content:"";position:absolute;left:9px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--jade),rgba(47,122,110,.15));}
+.timeline li{position:relative;padding-left:38px;margin-bottom:26px;}
+.timeline li::before{content:"";position:absolute;left:0;top:8px;width:20px;height:20px;border-radius:50%;background:var(--white);border:2px solid var(--jade);box-shadow:0 0 0 4px rgba(47,122,110,.10);}
+.timeline h3{margin:0 0 4px;font-size:1.02rem;}
+.timeline time{font-size:.8rem;color:var(--rouge);letter-spacing:.1em;}
+.timeline p{font-size:.92rem;color:var(--muted);margin:6px 0 0;}
+
+/* quote / press */
+.press{background:var(--ink-2);color:#e9e6dd;}
+.press h2,.press h3{color:#f4f2ec;}
+.press-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2.4vw,26px);}
+.press blockquote{margin:0;background:rgba(244,242,236,.06);border-left:3px solid var(--gold);border-radius:0 var(--radius) var(--radius) 0;padding:22px;}
+.press blockquote p{font-size:.95rem;color:#dcd8cd;margin:0 0 12px;}
+.press cite{font-style:normal;font-size:.82rem;color:var(--gold);letter-spacing:.1em;}
+
+/* faq */
+.faq-item{border-bottom:1px solid var(--line);}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;font-family:inherit;
+  font-size:1rem;color:var(--ink);padding:18px 42px 18px 0;cursor:pointer;position:relative;font-weight:700;
+}
+.faq-q::after{content:"＋";position:absolute;right:8px;top:50%;transform:translateY(-50%);color:var(--jade);font-size:1.1rem;transition:.25s;}
+.faq-item.open .faq-q::after{content:"－";color:var(--rouge);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;color:var(--muted);font-size:.93rem;}
+.faq-a p{padding:0 0 18px;margin:0;}
+.faq-item.open .faq-a{max-height:340px;}
+
+/* contact */
+.contact{background:linear-gradient(160deg,#eef0ea,#f4f2ec);border-top:1px solid var(--line);}
+.form-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,4vw,50px);}
+form label{display:block;font-size:.84rem;color:var(--ink-2);margin:14px 0 6px;}
+form input,form textarea,form select{
+  width:100%;padding:11px 14px;border:1px solid var(--line);border-radius:10px;
+  font-family:inherit;font-size:.92rem;background:var(--white);color:var(--ink);
+}
+form textarea{min-height:110px;resize:vertical;}
+.form-msg{font-size:.86rem;color:var(--jade);min-height:1.4em;margin-top:10px;}
+.info-panel{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:clamp(20px,2.6vw,30px);}
+.info-panel ul{list-style:none;padding:0;margin:16px 0 0;display:grid;gap:12px;font-size:.93rem;color:var(--muted);}
+.info-panel ul li b{color:var(--ink);display:block;font-size:.82rem;letter-spacing:.1em;}
+
+/* footer */
+footer{background:var(--ink);color:#b6b2a7;padding:clamp(40px,5vw,64px) 0 26px;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:clamp(20px,3vw,36px);}
+footer h4{color:#f4f2ec;font-size:.92rem;letter-spacing:.14em;margin-bottom:14px;}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px;font-size:.88rem;}
+footer a{color:#b6b2a7;}
+footer a:hover{color:var(--gold);}
+.foot-bottom{border-top:1px solid rgba(244,242,236,.14);margin-top:34px;padding-top:18px;font-size:.8rem;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;}
+
+/* toast + back to top */
+#toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:var(--ink);color:#f4f2ec;padding:11px 22px;border-radius:999px;font-size:.86rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:99;box-shadow:var(--shadow);
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+#toTop{
+  position:fixed;right:20px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  background:var(--jade);color:#fff;border:none;cursor:pointer;font-size:1.05rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:90;box-shadow:var(--shadow);
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{background:var(--jade-2);}
+
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .press-grid{grid-template-columns:1fr 1fr;}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  nav.primary{position:absolute;left:0;right:0;top:66px;background:var(--paper);border-bottom:1px solid var(--line);display:none;padding:12px clamp(16px,4vw,32px) 20px;}
+  nav.primary.open{display:block;}
+  nav.primary ul{flex-direction:column;gap:4px;}
+  nav.primary a{display:block;padding:10px 0;border-bottom:1px solid var(--line);}
+  .hero .wrap{grid-template-columns:1fr;}
+  .hero-art{order:-1;}
+  .story-grid,.form-grid{grid-template-columns:1fr;}
+  .grid-3,.grid-2,.press-grid{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr;}
+  .search-box input{width:90px;}
+}
+@media (max-width:480px){
+  .hero-stats{gap:16px;}
+  .hero-stats div{min-width:76px;}
+  .search-box{display:none;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="btn btn-primary" href="#main" style="position:absolute;left:-9999px;top:0;">跳至正文</a>
+
+<header class="site-header">
+  <div class="wrap nav-row">
+    <div class="logo" aria-label="大诗瑶品牌标识">大诗<span>瑶</span></div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">☰ 菜单</button>
+    <nav class="primary" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#origin">品牌源流</a></li>
+        <li><a href="#series">器物系列</a></li>
+        <li><a href="#journal">诗意手记</a></li>
+        <li><a href="#events">雅集日程</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">合作投稿</a></li>
+      </ul>
+    </nav>
+    <div class="search-box" role="search">
+      <input type="search" id="siteSearch" placeholder="搜索器物或手记" aria-label="站内搜索">
+      <button type="button" id="searchBtn">查找</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div>
+        <span class="tag">东方美学 · 原创国潮</span>
+        <h1 id="hero-title">大诗瑶，以诗入器，以瑶养心</h1>
+        <p>大诗瑶创立于二〇一六年，是一家以古风文创与诗意生活方式为核心的原创品牌。我们相信器物不止于使用，更是一段可以握在手里的句子。十年来，大诗瑶走过二十四节气，做过七十二场线下雅集，把香、纸、瓷、布与诗句一同带进日常。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#series">浏览器物系列</a>
+          <a class="btn btn-ghost" href="#origin">了解品牌源流</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>10</strong><span>年原创沉淀</span></div>
+          <div><strong>168</strong><span>款在售器物</span></div>
+          <div><strong>72</strong><span>场线下雅集</span></div>
+          <div><strong>26</strong><span>座城市合作</span></div>
+        </div>
+      </div>
+      <figure class="hero-art" style="margin:0;">
+        <img src="https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?auto=format&fit=crop&w=900&q=80" alt="大诗瑶新中式器物陈列，香炉、青瓷与宣纸手帖并置于木案上">
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="series" aria-labelledby="series-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">器物系列</span>
+        <h2 id="series-title">四个系列，把诗句做成日常用品</h2>
+        <p class="lead">大诗瑶的器物系列按可触感、可用性与可留存分类，每一件都从一句古词出发，最终落到案头、书桌与手心里。下面的卡片支持按类别筛选，也可以直接搜索关键词。</p>
+      </div>
+
+      <div class="chip-row" role="group" aria-label="器物系列分类筛选">
+        <button class="chip active" data-cat="all">全部</button>
+        <button class="chip" data-cat="incense">香事</button>
+        <button class="chip" data-cat="paper">纸帖</button>
+        <button class="chip" data-cat="ceramic">瓷器</button>
+        <button class="chip" data-cat="cloth">布艺</button>
+      </div>
+      <p class="filter-note" id="filterNote" aria-live="polite">当前显示全部 6 款代表作。</p>
+
+      <div class="grid grid-3" id="seriesGrid">
+        <article class="card" data-cat="incense" data-name="瑶光海棠线香礼盒">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1602874801007-bd458bb1b8b8?auto=format&fit=crop&w=800&q=80" alt="瑶光海棠线香礼盒，木质香盒内整齐摆放细长线香" loading="lazy"></div>
+          <div class="card-body">
+            <span class="card-meta">香事 · 2026 春季</span>
+            <h3>瑶光海棠线香礼盒</h3>
+            <p>以海棠初放为香韵母题，前调是微凉的梨白，中段转向温润檀木。大诗瑶在阳春三月手工压线，一盒十二支，对应十二个月令。</p>
+            <div class="card-actions">
+              <button class="act like" data-name="瑶光海棠线香礼盒" aria-pressed="false">♡ 赞 <span class="num">128</span></button>
+              <button class="act save" data-name="瑶光海棠线香礼盒" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="paper" data-name="诗帖手账二十四节气">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?auto=format&fit=crop&w=800&q=80" alt="诗帖手账二十四节气内页，竖排手写诗句与节气插画" loading="lazy"></div>
+          <div class="card-body">
+            <span class="card-meta">纸帖 · 常设</span>
+            <h3>诗帖手账·二十四节气</h3>
+            <p>大诗瑶邀约十二位书家书写节气短句，内页选用淡米色书写纸，可平摊、可撕页。每一册扉页都留有一枚空白印位，供持有者落款。</p>
+            <div class="card-actions">
+              <button class="act like" data-name="诗帖手账二十四节气" aria-pressed="false">♡ 赞 <span class="num">97</span></button>
+              <button class="act save" data-name="诗帖手账二十四节气" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="ceramic" data-name="青瑶影青茶盏">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?auto=format&fit=crop&w=800&q=80" alt="青瑶影青茶盏，盏壁薄透，釉色青白" loading="lazy"></div>
+          <div class="card-body">
+            <span class="card-meta">瓷器 · 2026 秋季</span>
+            <h3>青瑶影青茶盏</h3>
+            <p>取宋代影青釉的浅碧色，盏沿外翻便于品啜。大诗瑶与景德镇柴窑合作，闭窑三日后开窑，每窑成品率不足六成，杯底刻有窑次编号。</p>
+            <div class="card-actions">
+              <button class="act like" data-name="青瑶影青茶盏" aria-pressed="false">♡ 赞 <span class="num">215</span></button>
+              <button class="act save" data-name="青瑶影青茶盏" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="cloth" data-name="瑶锦月白巾帕">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1590736969955-71cc94901144?auto=format&fit=crop&w=800&q=80" alt="瑶锦月白巾帕，织物平铺并带有暗纹" loading="lazy"></div>
+          <div class="card-body">
+            <span class="card-meta">布艺 · 常设</span>
+            <h3>瑶锦月白巾帕</h3>
+            <p>以月白为主色，暗纹取自古代藻井的旋子结构。大诗瑶采用长绒棉与天丝混纺，湿水后更见柔软，边缘做了三重锁边，适合随身携带。</p>
+            <div class="card-actions">
+              <button class="act like" data-name="瑶锦月白巾帕" aria-pressed="false">♡ 赞 <span class="num">76</span></button>
+              <button class="act save" data-name="瑶锦月白巾帕" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="incense" data-name="听雨篆香铜炉">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=800&q=80" alt="听雨篆香铜炉，铜质香炉置于窗边木桌，烟气轻升" loading="lazy"></div>
+          <div class="card-body">
+            <span class="card-meta">香事 · 2026 冬季</span>
+            <h3>听雨篆香铜炉</h3>
+            <p>炉身以失蜡法铸造，外壁做旧至深栗色，炉盖镂空作雨打芭蕉纹。大诗瑶配套提供篆香灰与银镊，适合在睡前点起，让嗅觉先于灯火慢下来。</p>
+            <div class="card-actions">
+              <button class="act like" data-name="听雨篆香铜炉" aria-pressed="false">♡ 赞 <span class="num">163</span></button>
+              <button class="act save" data-name="听雨篆香铜炉" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="paper" data-name="素笺信纸套装">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=800&q=80" alt="素笺信纸套装，空白信笺与毛笔并放在书桌上" loading="lazy"></div>
+          <div class="card-body">
+            <span class="card-meta">纸帖 · 常设</span>
+            <h3>素笺信纸套装</h3>
+            <p>大诗瑶选用手工抄制的双层毛边纸，吸墨而不洇，纸面留有克制的淡青色栏线。一套八张，附牛皮封套，适合写一封需要慢慢寄出的信。</p>
+            <div class="card-actions">
+              <button class="act like" data-name="素笺信纸套装" aria-pressed="false">♡ 赞 <span class="num">84</span></button>
+              <button class="act save" data-name="素笺信纸套装" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section story" id="origin" aria-labelledby="origin-title">
+    <div class="wrap story-grid">
+      <div>
+        <span class="kicker">品牌源流</span>
+        <h2 id="origin-title">从一间旧书房开始的大诗瑶</h2>
+        <p>二〇一六年春天，大诗瑶的三位创始人租下杭州北郊一间老书房，把旧书架拆下改作展台。最初只做两件事：抄写喜欢的句子，把它们做成能用的小物。第一款产品是手糊的宣纸书签，首批只做了两百枚，在市集上半天售罄。</p>
+        <p>此后大诗瑶逐渐形成自己的方法：先有句子，再有器物。每一件新品都要先通过一道「可读性」检验——如果这件东西去掉包装还不能让人想起一句话，它就不会进入产品线。这套偏执的标准，让大诗瑶的产品更新速度慢于同行，却也留下了稳定的口碑。</p>
+        <ul class="fact-list">
+          <li><b>创立时间</b><span>2016 年 5 月，杭州</span></li>
+          <li><b>创作原则</b><span>先句子，后器物；宁慢勿滥</span></li>
+          <li><b>材质取向</b><span>可长期使用的天然材料，拒绝一次性化</span></li>
+          <li><b>合作方式</b><span>与瓷窑、纸坊、织坊长期绑定，小批量生产</span></li>
+        </ul>
+      </div>
+      <figure style="margin:0;">
+        <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=900&q=80" alt="大诗瑶创始工作室，旧书架、长桌与摊开的诗帖" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="journal" aria-labelledby="journal-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">诗意手记</span>
+        <h2 id="journal-title">大诗瑶的观察与札记</h2>
+        <p class="lead">这里记录大诗瑶在器物之外的一些判断：关于材料、关于节气、关于今天的人为什么要重新用起纸笔的次数。每篇手记都可以点赞与收藏，你的选择会决定下一篇的选题方向。</p>
+      </div>
+
+      <div class="grid grid-2">
+        <article class="card">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=900&q=80" alt="大诗瑶手记配图，窗台边的纸笔与一盏茶" loading="lazy"></div>
+          <div class="card-body">
+            <span class="card-meta">札记 · 观点</span>
+            <h3>为什么我们还在做手写本</h3>
+            <p>电子化的效率不可逆，但手写保留了思考的摩擦感。大诗瑶在设计诗帖手账时，刻意保留了会让人「慢半拍」的细节：需要自己落款、需要等墨干、需要翻页时停顿。摩擦不是缺陷，它是记忆的锚点。</p>
+            <div class="card-actions">
+              <button class="act like" data-name="为什么我们还在做手写本" aria-pressed="false">♡ 赞 <span class="num">142</span></button>
+              <button class="act save" data-name="为什么我们还在做手写本" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy" data-text="大诗瑶札记：为什么我们还在做手写本">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80" alt="大诗瑶节气手记配图，冬至时的一碗姜茶" loading="lazy"></div>
+          <div class="card-body">
+            <span class="card-meta">节气 · 观察</span>
+            <h3>冬至：让气味替时间说话</h3>
+            <p>大诗瑶每年冬至会推出限定香方，今年选择了以桂皮、豆蔻与一点点陈皮的组合。我们更愿意把它看作一种时间提示：一年将尽，屋子里需要有一种暖而克制的味道，提醒人坐下来。</p>
+            <div class="card-actions">
+              <button class="act like" data-name="冬至让气味替时间说话" aria-pressed="false">♡ 赞 <span class="num">119</span></button>
+              <button class="act save" data-name="冬至让气味替时间说话" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy" data-text="大诗瑶冬至手记：让气味替时间说话">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1481277542470-605612bd2d61?auto=format&fit=crop&w=900&q=80" alt="大诗瑶材料研究手记配图，陶瓷坯体与工具" loading="lazy"></div>
+          <div class="card-body">
+            <span class="card-meta">材料 · 档案</span>
+            <h3>影青釉的一年：从泥到盏</h3>
+            <p>大诗瑶在景德镇的合作窑口每年只烧四窑。这批影青釉从练泥到成品历时一百一十天，中间要经历两次素烧与一次高温烧成。我们保留了约三成的成品瑕疵，因为它们更诚实。</p>
+            <div class="card-actions">
+              <button class="act like" data-name="影青釉的一年" aria-pressed="false">♡ 赞 <span class="num">188</span></button>
+              <button class="act save" data-name="影青釉的一年" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy" data-text="大诗瑶材料档案：影青釉的一年">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=900&q=80" alt="大诗瑶城市观察手记配图，城市街角的老书店" loading="lazy"></div>
+          <div class="card-body">
+            <span class="card-meta">城市 · 观察</span>
+            <h3>在城市里寻找可以慢下来的角落</h3>
+            <p>大诗瑶在二十六座城市做过小型雅集，最常被问到的问题是：哪里还能安静坐一小时。我们的答案是老书店、社区茶室与旧厂房改造的展厅。它们共同点是灯光低、人不催。</p>
+            <div class="card-actions">
+              <button class="act like" data-name="在城市里寻找可以慢下来的角落" aria-pressed="false">♡ 赞 <span class="num">103</span></button>
+              <button class="act save" data-name="在城市里寻找可以慢下来的角落" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy" data-text="大诗瑶城市观察：在城市里寻找可以慢下来的角落">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="events" aria-labelledby="events-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">雅集日程</span>
+        <h2 id="events-title">大诗瑶近期的线下相聚</h2>
+        <p class="lead">雅集不设讲台，参与者围坐一桌，先闻香、再写字、后闲谈。每场人数控制在二十人以内，报名后以短信确认。以下为 2026 年冬季至 2027 年春季行程。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-12-13">2026 年 12 月 13 日 · 杭州</time>
+          <h3>冬至篆香会</h3>
+          <p>在拱墅区一处旧仓改造的茶空间，大诗瑶将带来今年的冬至限定香方。现场提供铜炉与篆模，参与者亲手压出一盘篆香，再以手写小笺记下当日的感受。</p>
+        </li>
+        <li>
+          <time datetime="2027-01-09">2027 年 1 月 9 日 · 苏州</time>
+          <h3>素笺书信夜</h3>
+          <p>大诗瑶与苏州一家纸坊联合举办，主题是「写一封不会立刻寄出的信」。现场备有手工毛边纸与八种墨色，完成后可自行封存，次年再拆。</p>
+        </li>
+        <li>
+          <time datetime="2027-02-21">2027 年 2 月 21 日 · 成都</time>
+          <h3>青瓷品啜课</h3>
+          <p>围绕影青釉茶盏的形制与手感展开，大诗瑶器物团队会带来不同窑次的杯盏供对比品啜，并讲解釉色在光线下的变化原因。</p>
+        </li>
+        <li>
+          <time datetime="2027-03-20">2027 年 3 月 20 日 · 北京</time>
+          <h3>春分织纹小课</h3>
+          <p>大诗瑶布艺系列的一次线下延伸，参与者可学习最简单的斜纹织造，并用自己织出的布条制作一枚书签，成品带回。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section press" aria-labelledby="press-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker" style="color:var(--gold);border-color:var(--gold);">外部评价</span>
+        <h2 id="press-title">关于大诗瑶的几种声音</h2>
+      </div>
+      <div class="press-grid">
+        <blockquote>
+          <p>「大诗瑶的东西有一种不着急的气质。你很难在一件器物上看到炫技，但用久了会发现每个细节都被想过一遍。」</p>
+          <cite>——《器物观察》2026 年 10 月刊</cite>
+        </blockquote>
+        <blockquote>
+          <p>「把古风做成日用品很容易流于表面，大诗瑶避开了这个陷阱，它从材料与工艺入手，而不是从符号入手。」</p>
+          <cite>——独立设计评论人 沈砚</cite>
+        </blockquote>
+        <blockquote>
+          <p>「参加过一次他们的篆香会，最意外的是没有人教你怎么拍照。两个小时里，大家只是闻、写、说，很少见。」</p>
+          <cite>——参与者 林女士，杭州</cite>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faq-title">
+    <div class="wrap" style="max-width:880px;">
+      <div class="section-head">
+        <span class="kicker">常见问答</span>
+        <h2 id="faq-title">关于大诗瑶的常见问题</h2>
+        <p class="lead">点击问题即可展开答案。若仍有疑问，可通过页面底部的合作投稿入口与我们联系。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">大诗瑶的器物是量产还是小批量手工制作？</button>
+          <div class="faq-a"><p>大诗瑶坚持小批量生产。瓷器类每窑数量有限，成品率通常不足六成；纸帖与布艺类由合作工坊按批次完成，单个款式的年度产量一般不超过三千件。我们更看重长期可用性，而非短期产能。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何判断自己适合哪一款线香？</button>
+          <div class="faq-a"><p>可以从两个维度判断：一是空间大小，小书房建议选择烟量较少的细支线香；二是时段，睡前适合偏木质或药材调的香方，白天工作则更宜清甜或微凉的前调。大诗瑶每款香品页都标注了烟量与留香时长。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">雅集报名后可以转让名额吗？</button>
+          <div class="faq-a"><p>可以。每场雅集人数上限二十人，名额可在活动开始前四十八小时通过报名短信中的链接转让给他人。若活动因场地原因取消，大诗瑶将全额退还报名费用并优先保留下一场的参与资格。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">大诗瑶是否接受品牌联名或内容合作？</button>
+          <div class="faq-a"><p>接受，但前提是合作方与东方美学或手工艺方向一致。我们通常需要两到三个月的共同开发周期，涵盖材料测试、打样与内容共创。可通过页面底部表单提交初步意向，团队会在一周内回复。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">诗帖手账可以单页撕下使用吗？</button>
+          <div class="faq-a"><p>可以。大诗瑶诗帖手账采用锁线胶装，内页可平摊至接近一百八十度，单页撕下时沿打孔虚线可整齐分离。撕下后的纸页建议夹入硬质文件夹，避免折痕影响书写。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section contact" id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">合作投稿</span>
+        <h2 id="contact-title">与大诗瑶一起做点什么</h2>
+        <p class="lead">无论是器物联名、手记投稿，还是希望成为大诗瑶在某个城市的雅集协办方，都可以在这里留下信息。我们尤其欢迎擅长材料研究、工艺记录与地方文化观察的写作者。</p>
+      </div>
+      <div class="form-grid">
+        <form id="coopForm" novalidate>
+          <label for="fname">称呼</label>
+          <input id="fname" name="fname" type="text" placeholder="请输入您的称呼" required>
+          <label for="femail">联系方式</label>
+          <input id="femail" name="femail" type="email" placeholder="邮箱或手机号" required>
+          <label for="ftype">合作类型</label>
+          <select id="ftype" name="ftype">
+            <option>器物联名</option>
+            <option>手记投稿</option>
+            <option>雅集协办</option>
+            <option>媒体采访</option>
+          </select>
+          <label for="fmsg">想说的话</label>
+          <textarea id="fmsg" name="fmsg" placeholder="简单描述您的想法、所在地与可投入的时间" required></textarea>
+          <p class="form-msg" id="formMsg" aria-live="polite"></p>
+          <button class="btn btn-primary" type="submit" style="margin-top:12px;">提交意向</button>
+        </form>
+        <aside class="info-panel">
+          <h3>联系信息</h3>
+          <p style="font-size:.93rem;color:var(--muted);">大诗瑶品牌工作室位于杭州拱墅区，日常接待时间为周二至周六。来访请提前三个工作日预约，以便安排器物讲解。</p>
+          <ul>
+            <li><b>工作室地址</b>杭州市拱墅区大兜路历史街区 · 大诗瑶器物室</li>
+            <li><b>合作邮箱</b>hello@dashiyao.example</li>
+            <li><b>投稿周期</b>手记投稿十五个工作日内答复</li>
+            <li><b>联名开发</b>建议预留两至三个月共同开发期</li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>大诗瑶</h4>
+        <p style="font-size:.88rem;max-width:34ch;">大诗瑶是一个以东方美学为底色的原创品牌，围绕古风文创、诗意生活与线下雅集持续创作。</p>
+      </div>
+      <div>
+        <h4>器物</h4>
+        <ul>
+          <li><a href="#series">香事系列</a></li>
+          <li><a href="#series">纸帖系列</a></li>
+          <li><a href="#series">瓷器系列</a></li>
+          <li><a href="#series">布艺系列</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容</h4>
+        <ul>
+          <li><a href="#origin">品牌源流</a></li>
+          <li><a href="#journal">诗意手记</a></li>
+          <li><a href="#press-title">外部评价</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与</h4>
+        <ul>
+          <li><a href="#events">雅集报名</a></li>
+          <li><a href="#contact">合作投稿</a></li>
+          <li><a href="#contact">联名开发</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2016–2026 大诗瑶品牌工作室 · 保留所有权利</span>
+      <span>大诗瑶 · 以诗入器，以瑶养心</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+  var toast=document.getElementById("toast"),toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove("show");},2000);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById("navToggle"),nav=document.getElementById("primaryNav");
+  navToggle.addEventListener("click",function(){
+    var open=nav.classList.toggle("open");
+    navToggle.setAttribute("aria-expanded",open?"true":"false");
+    navToggle.textContent=open?"✕ 收起":"☰ 菜单";
+  });
+  nav.addEventListener("click",function(e){
+    if(e.target.tagName==="A"&&window.innerWidth<=768){
+      nav.classList.remove("open");
+      navToggle.setAttribute("aria-expanded","false");
+      navToggle.textContent="☰ 菜单";
+    }
+  });
+
+  /* 分类筛选 */
+  var chips=document.querySelectorAll(".chip"),cards=document.querySelectorAll("#seriesGrid .card"),note=document.getElementById("filterNote");
+  var activeCat="all",searchTerm="";
+  function applyFilter(){
+    var visible=0;
+    cards.forEach(function(c){
+      var catOk=activeCat==="all"||c.dataset.cat===activeCat;
+      var termOk=!searchTerm||c.dataset.name.toLowerCase().indexOf(searchTerm)>-1||c.textContent.toLowerCase().indexOf(searchTerm)>-1;
+      var show=catOk&&termOk;
+      c.style.display=show?"":"none";
+      if(show)visible++;
+    });
+    if(searchTerm){
+      note.textContent=visible>0?("搜索“"+searchTerm+"”，找到 "+visible+" 款相关器物。"):("搜索“"+searchTerm+"”暂无匹配，试试「香」「纸」「瓷」「布」等关键词。");
+    }else{
+      note.textContent=activeCat==="all"?("当前显示全部 "+visible+" 款代表作。"):("当前类别共 "+visible+" 款代表作品。");
+    }
+  }
+  chips.forEach(function(ch){
+    ch.addEventListener("click",function(){
+      chips.forEach(function(x){x.classList.remove("active");});
+      ch.classList.add("active");
+      activeCat=ch.dataset.cat;
+      applyFilter();
+    });
+  });
+
+  /* 搜索过滤 */
+  var searchInput=document.getElementById("siteSearch"),searchBtn=document.getElementById("searchBtn");
+  function doSearch(){
+    searchTerm=searchInput.value.trim().toLowerCase();
+    applyFilter();
+    if(searchTerm){
+      document.getElementById("series").scrollIntoView({behavior:"smooth",block:"start"});
+    }
+  }
+  searchBtn.addEventListener("click",doSearch);
+  searchInput.addEventListener("keydown",function(e){if(e.key==="Enter"){e.preventDefault();doSearch();}});
+  searchInput.addEventListener("input",function(){
+    searchTerm=searchInput.value.trim().toLowerCase();
+    applyFilter();
+  });
+
+  /* 点赞 / 收藏 / 复制链接 */
+  document.addEventListener("click",function(e){
+    var t=e.target.closest(".act");
+    if(!t)return;
+    if(t.classList.contains("like")){
+      var num=t.querySelector(".num");
+      var n=parseInt(num.textContent,10);
+      if(t.classList.contains("liked")){
+        t.classList.remove("liked");num.textContent=n-1;t.setAttribute("aria-pressed","false");
+        showToast("已取消对「"+t.dataset.name+"」的点赞");
+      }else{
+        t.classList.add("liked");num.textContent=n+1;t.setAttribute("aria-pressed","true");
+        showToast("感谢点赞「"+t.dataset.name+"」");
+      }
+    }else if(t.classList.contains("save")){
+      var on=t.classList.toggle("saved");
+      t.setAttribute("aria-pressed",on?"true":"false");
+      t.textContent=on?"★ 已收藏":"☆ 收藏";
+      showToast(on?("已将「"+t.dataset.name+"」加入收藏"):("已取消收藏「"+t.dataset.name+"」"));
+    }else if(t.classList.contains("copy")){
+      var txt=t.dataset.text||location.href;
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(txt).then(function(){showToast("链接已复制："+txt);},function(){showToast("复制失败，请手动复制");});
+      }else{showToast("当前浏览器不支持自动复制");}
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll(".faq-q").forEach(function(btn){
+    btn.addEventListener("click",function(){
+      var item=btn.parentElement;
+      var open=item.classList.toggle("open");
+      btn.setAttribute("aria-expanded",open?"true":"false");
+    });
+  });
+
+  /* 表单反馈 */
+  var form=document.getElementById("coopForm"),fmsg=document.getElementById("formMsg");
+  form.addEventListener("submit",function(e){
+    e.preventDefault();
+    var name=document.getElementById("fname").value.trim();
+    var email=document.getElementById("femail").value.trim();
+    var msg=document.getElementById("fmsg").value.trim();
+    if(!name||!email||!msg){
+      fmsg.style.color="var(--rouge)";
+      fmsg.textContent="请填写称呼、联系方式与想说的话后再提交。";
+      return;
+    }
+    if(email.indexOf("@")===-1&&!/^1\d{10}$/.test(email)){
+      fmsg.style.color="var(--rouge)";
+      fmsg.textContent="请填写有效的邮箱或手机号。";
+      return;
+    }
+    fmsg.style.color="var(--jade)";
+    fmsg.textContent="已收到，"+name+"。大诗瑶会在七个工作日内回复你的意向。";
+    form.reset();
+    showToast("合作意向已提交");
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById("toTop");
+  window.addEventListener("scroll",function(){
+    toTop.classList.toggle("show",window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener("click",function(){window.scrollTo({top:0,behavior:"smooth"});});
+})();
+</script>
+</body>
+</html>
