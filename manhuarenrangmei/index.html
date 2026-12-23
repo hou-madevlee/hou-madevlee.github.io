@@ -1,0 +1,1016 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>漫画人_漫画人在线阅读平台_原创漫画作者社区</title>
+<meta name="description" content="漫画人是专注正版漫画阅读与原创创作的平台，汇聚热血、恋爱、悬疑等全品类漫画，支持在线追更、作者入驻与读者社区互动。">
+<meta name="keywords" content="漫画人,漫画人平台,漫画人在线阅读,原创漫画,漫画社区,国漫">
+<meta name="theme-color" content="#1f3a93">
+<link rel="canonical" href="https://www.mangaren.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "漫画人",
+  "alternateName": "漫画人在线阅读平台",
+  "url": "https://www.mangaren.example/",
+  "description": "漫画人是一个专注正版漫画阅读与原创漫画创作的平台，提供多品类漫画在线追更、作者入驻与读者社区互动。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "漫画人",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.mangaren.example/logo.png"
+    }
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f3a93;
+  --brand-2:#3b6dd8;
+  --brand-3:#7fa6f2;
+  --accent:#f25c54;
+  --accent-2:#ffb347;
+  --ink:#141a2b;
+  --ink-2:#3a4258;
+  --muted:#6b7488;
+  --line:#e3e7f0;
+  --bg:#f5f7fc;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(31,58,147,.10);
+  --shadow-hover:0 18px 44px rgba(31,58,147,.18);
+  --radius:18px;
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+:focus-visible{outline:3px solid var(--brand-3);outline-offset:3px;border-radius:8px}
+::selection{background:var(--brand-3);color:#0b1220}
+
+/* 顶部进度条 */
+#progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--brand),var(--accent));z-index:60}
+
+/* 头部 */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:saturate(160%) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.bar{
+  max-width:var(--max);margin:0 auto;padding:.7rem 1.1rem;
+  display:flex;align-items:center;gap:1rem;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.24rem;letter-spacing:.5px;
+  color:var(--brand);white-space:nowrap;
+}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:1rem;
+  box-shadow:0 6px 16px rgba(31,58,147,.28);
+}
+.logo small{display:block;font-size:.66rem;font-weight:500;color:var(--muted);letter-spacing:2px}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;gap:.15rem;list-style:none;margin:0;padding:0}
+nav.main a{
+  display:block;padding:.5rem .78rem;border-radius:10px;
+  font-size:.94rem;color:var(--ink-2);transition:background .2s,color .2s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:#eef2fd;color:var(--brand)}
+.nav-toggle{display:none;width:42px;height:42px;border-radius:10px;border:1px solid var(--line);background:#fff}
+.nav-toggle span{display:block;width:18px;height:2px;background:var(--ink);margin:3.5px auto;transition:.25s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(5.5px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-5.5px) rotate(-45deg)}
+
+/* 通用容器 */
+.wrap{max-width:var(--max);margin:0 auto;padding:0 1.1rem}
+section{padding:4.2rem 0}
+.sec-title{display:flex;align-items:flex-end;gap:.9rem;flex-wrap:wrap;margin-bottom:1.5rem}
+.sec-title h2{
+  font-size:clamp(1.4rem,3.2vw,1.95rem);margin:0;letter-spacing:.5px;
+}
+.sec-title h2::after{
+  content:"";display:block;width:52px;height:4px;border-radius:4px;margin-top:.6rem;
+  background:linear-gradient(90deg,var(--brand),var(--accent-2));
+}
+.sec-title p{margin:0;color:var(--muted);font-size:.94rem}
+.eyebrow{
+  display:inline-block;font-size:.76rem;letter-spacing:2px;color:var(--brand);
+  background:#eaefff;padding:.25rem .7rem;border-radius:999px;margin-bottom:.7rem;font-weight:700;
+}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;padding:4.6rem 0 4rem;
+  background:
+    radial-gradient(900px 480px at 12% -10%, #dfe8ff 0%, transparent 60%),
+    radial-gradient(760px 420px at 92% 8%, #ffe6e0 0%, transparent 62%),
+    linear-gradient(180deg,#fbfcff 0%, var(--bg) 100%);
+}
+.hero-inner{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center}
+.hero h1{
+  font-size:clamp(1.9rem,4.6vw,3rem);line-height:1.28;margin:.2rem 0 1rem;letter-spacing:.5px;
+}
+.hero h1 .hl{
+  background:linear-gradient(90deg,var(--brand),var(--accent));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero p.lead{font-size:1.02rem;color:var(--ink-2);margin:0 0 1.6rem;max-width:40rem}
+.hero-cta{display:flex;gap:.8rem;flex-wrap:wrap;margin-bottom:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.72rem 1.35rem;border-radius:999px;
+  font-weight:700;font-size:.95rem;transition:transform .18s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 10px 24px rgba(31,58,147,.28)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 32px rgba(31,58,147,.36)}
+.btn-ghost{background:#fff;color:var(--brand);border:1px solid #cfdafc}
+.btn-ghost:hover{background:#eef2fd;transform:translateY(-2px)}
+.stats{display:flex;gap:1.6rem;flex-wrap:wrap;list-style:none;margin:0;padding:0}
+.stats li{display:flex;flex-direction:column}
+.stats b{font-size:1.35rem;color:var(--brand);line-height:1.2}
+.stats span{font-size:.82rem;color:var(--muted)}
+.hero-art{
+  position:relative;border-radius:26px;overflow:hidden;background:#fff;
+  box-shadow:var(--shadow-hover);border:1px solid #e8edfb;
+}
+.hero-art img{aspect-ratio:4/3;object-fit:cover}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;background:rgba(255,255,255,.94);
+  border-radius:14px;padding:.6rem .9rem;font-size:.82rem;color:var(--ink-2);
+  box-shadow:0 8px 22px rgba(0,0,0,.12);
+}
+.hero-badge b{color:var(--accent)}
+
+/* 数据条 */
+.stripe{
+  background:linear-gradient(135deg,var(--brand) 0%,#2b4fb3 55%,#3f74de 100%);
+  color:#fff;padding:2.2rem 0;
+}
+.stripe .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center}
+.stripe b{display:block;font-size:1.7rem;letter-spacing:.5px}
+.stripe span{font-size:.85rem;opacity:.86}
+
+/* 内容卡片 */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.3rem}
+.card{
+  background:var(--card);border-radius:var(--radius);border:1px solid var(--line);
+  padding:1.5rem;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#cfdafc}
+.card h3{margin:.2rem 0 .55rem;font-size:1.08rem}
+.card p{margin:0;color:var(--ink-2);font-size:.93rem}
+.card .ico{
+  width:46px;height:46px;border-radius:13px;display:grid;place-items:center;font-size:1.2rem;
+  background:#eef2fd;color:var(--brand);margin-bottom:.8rem;
+}
+
+/* 筛选 */
+.toolbar{display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;margin-bottom:1.4rem}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap}
+.chip{
+  padding:.42rem 1rem;border-radius:999px;border:1px solid #d6dff5;background:#fff;
+  font-size:.87rem;color:var(--ink-2);transition:.2s;
+}
+.chip:hover{background:#eef2fd;border-color:#b9c9f0}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 8px 18px rgba(31,58,147,.24)}
+.search-box{position:relative;margin-left:auto;min-width:min(280px,100%)}
+.search-box input{
+  width:100%;padding:.6rem 2.5rem .6rem 1rem;border-radius:999px;border:1px solid #d6dff5;
+  background:#fff;font-size:.9rem;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand-3);outline:none;box-shadow:0 0 0 3px rgba(127,166,242,.35)}
+.search-box .hint{position:absolute;right:1rem;top:50%;transform:translateY(-50%);color:var(--muted);font-size:.85rem}
+.no-result{display:none;padding:1.6rem;text-align:center;color:var(--muted);background:#fff;border-radius:14px;border:1px dashed #d6dff5}
+
+/* 作品卡 */
+.work{
+  background:#fff;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;
+}
+.work:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover)}
+.work .thumb{position:relative;overflow:hidden;aspect-ratio:16/10;background:#eef2fd}
+.work .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .45s}
+.work:hover .thumb img{transform:scale(1.06)}
+.work .tag{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(20,26,43,.82);color:#fff;
+  font-size:.74rem;padding:.2rem .62rem;border-radius:999px;letter-spacing:.5px;
+}
+.work-body{padding:1.05rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.work-body h3{margin:0;font-size:1.02rem}
+.work-body p{margin:0;font-size:.88rem;color:var(--muted);flex:1}
+.work-meta{display:flex;align-items:center;gap:.6rem;font-size:.8rem;color:var(--muted);flex-wrap:wrap}
+.dot{width:4px;height:4px;border-radius:50%;background:#c3cce0}
+.work-actions{display:flex;gap:.5rem;margin-top:.3rem}
+.mini{
+  display:inline-flex;align-items:center;gap:.32rem;padding:.34rem .72rem;border-radius:999px;
+  border:1px solid #dde4f6;font-size:.82rem;color:var(--ink-2);background:#fbfcff;transition:.2s;
+}
+.mini:hover{background:#eef2fd;border-color:#b9c9f0;color:var(--brand)}
+.mini.active{background:#ffeceb;border-color:#ffc9c5;color:var(--accent)}
+.mini.active.save{background:#eef6ff;border-color:#b8d5ff;color:var(--brand)}
+
+/* 作者 / 访谈 */
+.author-list{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+.author-card{
+  background:#fff;border-radius:var(--radius);border:1px solid var(--line);padding:1.3rem 1rem;text-align:center;
+  transition:transform .22s,box-shadow .22s;
+}
+.author-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover)}
+.author-card img{width:76px;height:76px;border-radius:50%;object-fit:cover;margin:0 auto .8rem;border:3px solid #eaf0ff}
+.author-card h3{margin:0 0 .2rem;font-size:1rem}
+.author-card p{margin:0;font-size:.83rem;color:var(--muted)}
+
+/* 文章列表 */
+.article{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.3rem;
+  display:grid;grid-template-columns:110px 1fr;gap:1.1rem;align-items:center;
+  transition:transform .2s,box-shadow .2s;
+}
+.article:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.article img{border-radius:12px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.article h3{margin:0 0 .3rem;font-size:1.02rem;line-height:1.5}
+.article p{margin:0 0 .45rem;font-size:.88rem;color:var(--ink-2)}
+.article .date{font-size:.78rem;color:var(--muted)}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.75rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;padding:1rem 1.2rem;font-weight:700;font-size:.96rem;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;transition:background .2s;
+}
+.faq-q:hover{background:#f7f9ff}
+.faq-q .plus{color:var(--brand);font-size:1.15rem;transition:transform .25s}
+.faq-item.open .faq-q{background:#eef2fd;color:var(--brand)}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-a p{margin:0 0 1rem;font-size:.92rem;color:var(--ink-2)}
+
+/* 评论 */
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem}
+.comment-box h3{margin:0 0 .4rem;font-size:1.05rem}
+.comment-box .sub{color:var(--muted);font-size:.86rem;margin:0 0 1rem}
+.comment{display:flex;gap:.8rem;padding:.85rem 0;border-top:1px dashed #e6eaf4}
+.comment .avatar{
+  width:40px;height:40px;border-radius:50%;flex:0 0 40px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand-2),var(--brand-3));color:#fff;font-weight:700;font-size:.88rem;
+}
+.comment b{font-size:.9rem}
+.comment p{margin:.15rem 0 0;font-size:.88rem;color:var(--ink-2)}
+.comment time{font-size:.75rem;color:var(--muted)}
+
+/* CTA */
+.cta{
+  background:
+    radial-gradient(700px 320px at 88% 10%, rgba(255,179,71,.28), transparent 60%),
+    linear-gradient(135deg,#192a5c,#2b4fb3 60%,#3f74de);
+  color:#fff;border-radius:26px;padding:3rem 2rem;text-align:center;box-shadow:var(--shadow-hover);
+}
+.cta h2{margin:.3rem 0 .8rem;font-size:clamp(1.4rem,3.2vw,2rem)}
+.cta p{margin:0 auto 1.6rem;max-width:46rem;color:#dde5ff;font-size:.96rem}
+.cta .btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.4)}
+.cta .btn-ghost:hover{background:rgba(255,255,255,.22)}
+
+/* footer */
+footer.site{background:#111827;color:#c8d0e4;padding:3rem 0 1.4rem;margin-top:1rem}
+footer.site .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+footer.site h3{color:#fff;font-size:.98rem;margin:0 0 .9rem}
+footer.site p{font-size:.86rem;color:#9aa5bf;margin:0 0 .8rem}
+footer.site ul{list-style:none;margin:0;padding:0}
+footer.site li{margin-bottom:.5rem}
+footer.site a{font-size:.86rem;color:#c8d0e4;transition:color .2s}
+footer.site a:hover{color:#8fb0ff}
+.copyright{
+  border-top:1px solid #222c40;margin-top:2rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#7e8aa6;
+}
+
+/* 悬浮按钮 */
+.fab{
+  position:fixed;right:1rem;bottom:1.2rem;z-index:45;display:flex;flex-direction:column;gap:.6rem;
+}
+.fab button{
+  width:46px;height:46px;border-radius:14px;background:#fff;border:1px solid var(--line);
+  box-shadow:0 10px 24px rgba(31,58,147,.16);display:grid;place-items:center;font-size:1rem;
+  color:var(--brand);opacity:0;pointer-events:none;transition:.25s;
+}
+.fab button.show{opacity:1;pointer-events:auto}
+.fab button:hover{background:#eef2fd;transform:translateY(-2px)}
+
+/* Toast */
+#toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);z-index:70;
+  background:rgba(17,24,39,.94);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.28s;white-space:nowrap;
+  box-shadow:0 12px 28px rgba(0,0,0,.3);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 弹窗 */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(15,22,40,.55);backdrop-filter:blur(3px);
+  display:grid;place-items:center;padding:1.2rem;z-index:80;opacity:0;pointer-events:none;transition:.25s;
+}
+.modal-mask.show{opacity:1;pointer-events:auto}
+.modal{
+  background:#fff;border-radius:20px;max-width:520px;width:100%;padding:1.6rem;
+  box-shadow:0 30px 70px rgba(0,0,0,.35);transform:translateY(12px);transition:.25s;
+}
+.modal-mask.show .modal{transform:translateY(0)}
+.modal h3{margin:0 0 .5rem;font-size:1.15rem}
+.modal p{margin:0 0 1rem;font-size:.92rem;color:var(--ink-2)}
+.modal-actions{display:flex;gap:.7rem;justify-content:flex-end;flex-wrap:wrap}
+.modal input,.modal textarea{
+  width:100%;padding:.65rem .85rem;border-radius:12px;border:1px solid #d6dff5;font:inherit;font-size:.9rem;margin-bottom:.8rem;
+}
+.modal textarea{min-height:92px;resize:vertical}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .author-list{grid-template-columns:repeat(3,1fr)}
+  .stripe .wrap{grid-template-columns:repeat(2,1fr);gap:1.4rem}
+  footer.site .cols{grid-template-columns:1.2fr 1fr 1fr}
+}
+@media (max-width:768px){
+  section{padding:2.8rem 0}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 18px 30px rgba(31,58,147,.10);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  nav.main.open{max-height:420px}
+  nav.main ul{flex-direction:column;padding:.6rem 1rem 1rem;gap:.1rem}
+  nav.main a{padding:.75rem .8rem;border-radius:10px}
+  .nav-toggle{display:block;margin-left:auto}
+  .grid-3,.grid-2,.author-list{grid-template-columns:1fr}
+  .article{grid-template-columns:1fr}
+  .article img{aspect-ratio:16/9}
+  .search-box{margin-left:0;width:100%}
+  .search-box .hint{position:static;transform:none;padding:.4rem .2rem 0;display:block}
+  .hero{padding:3rem 0 2.6rem}
+  footer.site .cols{grid-template-columns:1fr 1fr}
+  .cta{padding:2.2rem 1.3rem}
+  .fab button{width:42px;height:42px}
+}
+@media (max-width:480px){
+  .logo small{display:none}
+  .stats{gap:1.1rem}
+  footer.site .cols{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<div id="progress" aria-hidden="true"></div>
+
+<header class="site">
+  <div class="bar">
+    <a class="logo" href="#top" aria-label="漫画人 首页">
+      <span class="mark" aria-hidden="true">漫</span>
+      <span>漫画人<small>MANGA REN</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top">首页</a></li>
+        <li><a href="#about">平台介绍</a></li>
+        <li><a href="#works">热门漫画</a></li>
+        <li><a href="#creators">创作者</a></li>
+        <li><a href="#news">漫画资讯</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">加入漫画人</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">正版在线阅读 · 原创漫画社区</span>
+        <h1 id="heroTitle">漫画人，让每一部<span class="hl">好漫画</span>都被认真读完</h1>
+        <p class="lead">漫画人是一个面向读者与创作者的双向平台。读者可以在这里追更热血、恋爱、悬疑、治愈与国风等全品类作品；创作者可以发布连载、积累读者、参与官方企划。我们坚持正版授权、高清画质与清晰的阅读体验，让漫画人的每一次翻页都值得期待。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#works">开始阅读热门漫画 →</a>
+          <a class="btn btn-ghost" href="#join">了解作者入驻</a>
+        </div>
+        <ul class="stats">
+          <li><b>12,800+</b><span>在架漫画作品</span></li>
+          <li><b>3,600 万</b><span>累计活跃读者</span></li>
+          <li><b>4.9 分</b><span>应用商店平均评分</span></li>
+        </ul>
+      </div>
+      <figure class="hero-art" style="margin:0">
+        <img src="https://picsum.photos/seed/mangaren-hero/960/720" alt="漫画人阅读界面展示，读者正在翻阅高清连载漫画" width="960" height="720" loading="eager">
+        <figcaption class="hero-badge">今日更新 <b>2,470</b> 话，追更提醒已开启</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 数据条 -->
+  <section class="stripe" aria-label="平台核心数据" style="padding:2.2rem 0">
+    <div class="wrap">
+      <div><b>8 大</b><span>漫画题材频道</span></div>
+      <div><b>98.6%</b><span>正版授权覆盖率</span></div>
+      <div><b>0.8 秒</b><span>平均首屏渲染</span></div>
+      <div><b>24 小时</b><span>审核与客服响应</span></div>
+    </div>
+  </section>
+
+  <!-- 平台介绍 -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="sec-title">
+        <h2 id="aboutTitle">为什么选择漫画人</h2>
+        <p>从阅读体验到创作生态，我们只做三件把漫画人做好做深的事。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">📖</div>
+          <h3>沉浸式阅读体验</h3>
+          <p>漫画人提供条漫与页漫双模式切换、自动翻页、夜间护眼配色与离线缓存。画面支持最高 4K 清晰度，缩放大图不糊、翻页不卡顿，适合通勤、睡前与长时间追更等不同场景。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🛡️</div>
+          <h3>正版授权与内容安全</h3>
+          <p>所有上架漫画均经过授权核验与分级标注，漫画人内容审核团队按统一标准处理画面与评论，配合未成年人保护模式，让阅读环境更干净、更放心。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">✍️</div>
+          <h3>创作者友好机制</h3>
+          <p>从投稿、分镜评阅到签约上架，漫画人为作者提供完整的成长路径。新人可参与新星扶持计划，成熟作者可获得数据看板、读者画像与企划定制服务。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">💬</div>
+          <h3>有温度的读者社区</h3>
+          <p>每一话都设有读者评论区与弹幕彩蛋，你的表情、点赞与收藏都会被作者看到。漫画人社区的评论展示按质量排序，鼓励有内容的二次创作与剧情解析。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🔎</div>
+          <h3>精准的题材检索</h3>
+          <p>漫画人内置题材标签、更新时间、完结状态、评分区间与角色设定等多维筛选条件，帮助你在海量作品中快速定位想看的内容，减少无效浏览。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">📶</div>
+          <h3>稳定的技术底座</h3>
+          <p>漫画人采用自适应图片压缩与边缘分发，弱网环境下自动降级清晰度，流量消耗降低约三成，同时保持文字与对话清晰可读。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 热门漫画 -->
+  <section id="works" aria-labelledby="worksTitle">
+    <div class="wrap">
+      <div class="sec-title">
+        <h2 id="worksTitle">漫画人热门作品</h2>
+        <p>按题材筛选你感兴趣的连载，或直接搜索作品名与作者名。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" role="group" aria-label="题材筛选">
+          <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="热血" aria-pressed="false">热血</button>
+          <button class="chip" data-filter="恋爱" aria-pressed="false">恋爱</button>
+          <button class="chip" data-filter="悬疑" aria-pressed="false">悬疑</button>
+          <button class="chip" data-filter="国风" aria-pressed="false">国风</button>
+          <button class="chip" data-filter="治愈" aria-pressed="false">治愈</button>
+        </div>
+        <div class="search-box">
+          <input type="search" id="workSearch" placeholder="搜索作品或作者，如：铃兰" aria-label="搜索漫画作品">
+          <span class="hint" id="searchHint" aria-hidden="true">🔍</span>
+        </div>
+      </div>
+
+      <div class="grid-3" id="workGrid">
+        <article class="work" data-cat="热血" data-keywords="赤焰棋士 秦野 竞技 少年 热血">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/mangaren-w1/640/400" alt="热血少年漫画《赤焰棋士》封面，少年棋手在赛场上逆风翻盘" width="640" height="400" loading="lazy">
+            <span class="tag">热血竞技</span>
+          </div>
+          <div class="work-body">
+            <h3>赤焰棋士</h3>
+            <p>一个来自小镇的少年以棋入道，在职业联赛中一路逆袭。作者用密集的分镜把对局的紧张感画进纸面，被称为漫画人年度最具节奏感的作品。</p>
+            <div class="work-meta"><span>秦野</span><span class="dot"></span><span>连载中 · 142 话</span></div>
+            <div class="work-actions">
+              <button class="mini like" data-count="1284">❤ <span>1284</span></button>
+              <button class="mini save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="恋爱" data-keywords="九号便利店 苏晴 都市 恋爱 治愈">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/mangaren-w2/640/400" alt="都市恋爱漫画《九号便利店》封面，深夜便利店里的两位主角对视" width="640" height="400" loading="lazy">
+            <span class="tag">都市恋爱</span>
+          </div>
+          <div class="work-body">
+            <h3>九号便利店</h3>
+            <p>深夜班店员与常客之间慢慢生长的情感，被写进一罐热牛奶和一盏门口的灯里。漫画人读者评价它是“适合晚上一个人慢慢翻的作品”。</p>
+            <div class="work-meta"><span>苏晴</span><span class="dot"></span><span>连载中 · 88 话</span></div>
+            <div class="work-actions">
+              <button class="mini like" data-count="976">❤ <span>976</span></button>
+              <button class="mini save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="悬疑" data-keywords="雾港档案 路明 悬疑 推理 都市">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/mangaren-w3/640/400" alt="悬疑推理漫画《雾港档案》封面，雾中的港口与档案柜" width="640" height="400" loading="lazy">
+            <span class="tag">悬疑推理</span>
+          </div>
+          <div class="work-body">
+            <h3>雾港档案</h3>
+            <p>档案管理员在旧港区发现一份不该存在的卷宗。层层反转的叙事与冷色调画面，让《雾港档案》成为漫画人悬疑频道连续三个季度的高分作品。</p>
+            <div class="work-meta"><span>路明</span><span class="dot"></span><span>连载中 · 67 话</span></div>
+            <div class="work-actions">
+              <button class="mini like" data-count="1542">❤ <span>1542</span></button>
+              <button class="mini save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="国风" data-keywords="山河小食记 白露 国风 美食 温暖">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/mangaren-w4/640/400" alt="国风美食漫画《山河小食记》封面，古风小镇里的市集与炊烟" width="640" height="400" loading="lazy">
+            <span class="tag">国风美食</span>
+          </div>
+          <div class="work-body">
+            <h3>山河小食记</h3>
+            <p>以二十四节气为线索，用一则则小食故事串起山河风物。画面考究、用色温润，漫画人国风频道推荐给喜欢慢节奏读物的读者。</p>
+            <div class="work-meta"><span>白露</span><span class="dot"></span><span>连载中 · 53 话</span></div>
+            <div class="work-actions">
+              <button class="mini like" data-count="845">❤ <span>845</span></button>
+              <button class="mini save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="治愈" data-keywords="猫与晾衣绳 林小满 治愈 日常 生活">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/mangaren-w5/640/400" alt="治愈日常漫画《猫与晾衣绳》封面，阳光下的天台与晾晒的床单" width="640" height="400" loading="lazy">
+            <span class="tag">治愈日常</span>
+          </div>
+          <div class="work-body">
+            <h3>猫与晾衣绳</h3>
+            <p>没有大事件，只有天台上的风、邻居的猫和晾不干的床单。作者用极简线条记录普通人的生活碎片，被读者称作“漫画人里最适合周末读的一本”。</p>
+            <div class="work-meta"><span>林小满</span><span class="dot"></span><span>已完结 · 40 话</span></div>
+            <div class="work-actions">
+              <button class="mini like" data-count="612">❤ <span>612</span></button>
+              <button class="mini save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="热血" data-keywords="深空摆渡 奕川 科幻 热血 冒险">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/mangaren-w6/640/400" alt="科幻冒险漫画《深空摆渡》封面，星云之间的摆渡飞船" width="640" height="400" loading="lazy">
+            <span class="tag">科幻冒险</span>
+          </div>
+          <div class="work-body">
+            <h3>深空摆渡</h3>
+            <p>在星系边缘经营一艘摆渡船的少年，接下了一单改变航线的委托。宏大场景与细腻人物并重，漫画人科幻频道的口碑之作。</p>
+            <div class="work-meta"><span>奕川</span><span class="dot"></span><span>连载中 · 76 话</span></div>
+            <div class="work-actions">
+              <button class="mini like" data-count="1120">❤ <span>1120</span></button>
+              <button class="mini save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的作品，试试换个关键词，或者点击“全部”查看漫画人的完整书架。</p>
+    </div>
+  </section>
+
+  <!-- 创作者 -->
+  <section id="creators" aria-labelledby="creatorsTitle">
+    <div class="wrap">
+      <div class="sec-title">
+        <h2 id="creatorsTitle">漫画人上的创作者</h2>
+        <p>他们用一支笔，把读者留在每一格画里。</p>
+      </div>
+      <div class="author-list">
+        <article class="author-card">
+          <img src="https://picsum.photos/seed/mangaren-a1/240/240" alt="漫画人签约作者秦野的头像" width="240" height="240" loading="lazy">
+          <h3>秦野</h3>
+          <p>代表作《赤焰棋士》<br>擅长竞技分镜与节奏控制</p>
+        </article>
+        <article class="author-card">
+          <img src="https://picsum.photos/seed/mangaren-a2/240/240" alt="漫画人签约作者苏晴的头像" width="240" height="240" loading="lazy">
+          <h3>苏晴</h3>
+          <p>代表作《九号便利店》<br>都市情感与日常细节见长</p>
+        </article>
+        <article class="author-card">
+          <img src="https://picsum.photos/seed/mangaren-a3/240/240" alt="漫画人签约作者路明的头像" width="240" height="240" loading="lazy">
+          <h3>路明</h3>
+          <p>代表作《雾港档案》<br>擅长悬疑叙事与氛围营造</p>
+        </article>
+        <article class="author-card">
+          <img src="https://picsum.photos/seed/mangaren-a4/240/240" alt="漫画人签约作者白露的头像" width="240" height="240" loading="lazy">
+          <h3>白露</h3>
+          <p>代表作《山河小食记》<br>国风题材与风物考据的坚持者</p>
+        </article>
+      </div>
+      <div class="grid-2" style="margin-top:1.4rem">
+        <article class="card">
+          <h3>新星扶持计划</h3>
+          <p>面向首次在漫画人连载的作者，提供编辑一对一评阅、首页推荐位、分镜指导课与首月流量扶持。只要你有完整的第一话，就可以提交投稿，漫画人编辑团队会在 7 个工作日内给出明确的修改意见或签约意向。</p>
+        </article>
+        <article class="card">
+          <h3>成熟作者成长体系</h3>
+          <p>漫画人为签约作者开放数据看板，展示读者留存、追更率、章节完读与评论情绪分析，帮助你判断哪一话的节奏需要调整。同时支持企划定制、实体出版合作与周边开发对接，让一部作品的商业价值不止于在线阅读。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯 -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-title">
+        <h2 id="newsTitle">漫画人资讯与阅读指南</h2>
+        <p>平台动态、作品点评与阅读技巧，保持每周更新。</p>
+      </div>
+      <div class="grid-2" style="gap:1rem">
+        <article class="article">
+          <img src="https://picsum.photos/seed/mangaren-n1/320/240" alt="漫画人年度国漫企划发布会的现场画面" width="320" height="240" loading="lazy">
+          <div>
+            <h3>漫画人年度国风企划启动，新增 12 部原创连载</h3>
+            <p>本次企划围绕节气、器物与地方风物展开，漫画人联合多位国风作者推出系列短篇，并在阅读器中加入背景考据浮层，读者可边读边看设定说明。</p>
+            <span class="date">2026-11-28</span>
+          </div>
+        </article>
+        <article class="article">
+          <img src="https://picsum.photos/seed/mangaren-n2/320/240" alt="漫画人阅读器深色模式界面的细节展示" width="320" height="240" loading="lazy">
+          <div>
+            <h3>阅读器 6.2 版本上线：深色模式与离线缓存优化</h3>
+            <p>新版本重写了图片解码流程，漫画人弱网环境下的章节加载时间明显缩短；深色模式针对夜间阅读重新调校对比度，长时间阅读不易疲劳。</p>
+            <span class="date">2026-11-19</span>
+          </div>
+        </article>
+        <article class="article">
+          <img src="https://picsum.photos/seed/mangaren-n3/320/240" alt="读者在漫画人社区讨论分镜与叙事的画面" width="320" height="240" loading="lazy">
+          <div>
+            <h3>如何判断一部漫画是否值得追更？五个观察维度</h3>
+            <p>从开篇三话的信息密度、人物动机是否成立、分镜是否服务于情绪，到更新稳定性与作者的文字说明，这些细节往往比题材本身更能决定阅读体验。</p>
+            <span class="date">2026-11-06</span>
+          </div>
+        </article>
+        <article class="article">
+          <img src="https://picsum.photos/seed/mangaren-n4/320/240" alt="漫画人签约作者访谈录制现场" width="320" height="240" loading="lazy">
+          <div>
+            <h3>对话《雾港档案》作者路明：悬念要藏在日常里</h3>
+            <p>路明谈到，好的悬疑不靠反转堆叠，而是让读者在熟悉的场景里感到一丝不对劲。他也分享了在漫画人平台连载时，如何根据评论区反馈调整章节结尾的节奏。</p>
+            <span class="date">2026-10-25</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-title">
+        <h2 id="faqTitle">关于漫画人的常见问答</h2>
+        <p>点击问题展开查看详细说明。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">漫画人是免费阅读平台吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>漫画人采用“免费章节 + 会员解锁”的混合模式。大部分作品的前若干话可免费阅读，后续章节支持单话购买或会员通读。平台会定期开放限免活动，具体以作品页标注为准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何在漫画人上投稿成为作者？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>在页面下方点击“加入漫画人”，填写作品名称、题材与第一话内容摘要即可提交。漫画人编辑团队会在 7 个工作日内联系你，给出修改建议或签约邀请。新人作者可同时申请新星扶持计划。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">漫画人的作品是否为正版授权？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>是。漫画人上架内容均需提供授权文件或原创声明，平台完成核验后才会开放阅读。若读者发现疑似侵权内容，可通过举报入口反馈，平台会在 24 小时内处理。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">阅读漫画人时卡顿或图片模糊怎么办？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议先在阅读设置中切换清晰度，漫画人默认会根据网络状况自适应。若使用移动端，可清理缓存后重试；仍无法解决时，通过页面底部反馈入口提交设备型号与章节信息，技术团队会跟进排查。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 评论 -->
+  <section aria-labelledby="commentTitle">
+    <div class="wrap">
+      <div class="comment-box">
+        <h3 id="commentTitle">漫画人读者怎么说</h3>
+        <p class="sub">以下为近期读者在漫画人社区的公开留言摘录。</p>
+        <div class="comment">
+          <div class="avatar" aria-hidden="true">陈</div>
+          <div>
+            <b>陈同学</b> <time datetime="2026-12-01">2026-12-01</time>
+            <p>追《赤焰棋士》追了快一年，秦野的分镜真的很稳，尤其是决赛那几话，翻页的时候心跳都跟着快了。漫画人的追更提醒很实用，再也不用自己记更新时间。</p>
+          </div>
+        </div>
+        <div class="comment">
+          <div class="avatar" aria-hidden="true">林</div>
+          <div>
+            <b>林间有雾</b> <time datetime="2026-11-29">2026-11-29</time>
+            <p>《雾港档案》的伏笔埋得非常好，每次以为看懂了，下一话又推翻。漫画人悬疑频道的筛选很好用，可以按完结状态挑，我不用再追连载追到中途放弃了。</p>
+          </div>
+        </div>
+        <div class="comment">
+          <div class="avatar" aria-hidden="true">阿</div>
+          <div>
+            <b>阿柴</b> <time datetime="2026-11-26">2026-11-26</time>
+            <p>作为新作者，在漫画人投稿后编辑给了很具体的分镜建议，不是一句“再努力”就完事。现在我的作品已经上架，第一次看到读者给自己点赞的提示，还挺感动的。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / 加入 -->
+  <section id="join">
+    <div class="wrap">
+      <div class="cta">
+        <span class="eyebrow" style="background:rgba(255,255,255,.16);color:#fff">把故事交给漫画人</span>
+        <h2>无论你是读者还是作者，都欢迎来到漫画人</h2>
+        <p>读者可以在这里找到稳定的更新节奏与干净的阅读环境；作者可以在这里获得真实的反馈与可预期的成长路径。打开漫画人，从你的第一部作品或第一部收藏开始。</p>
+        <div style="display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap">
+          <button class="btn btn-primary" id="openSubmit" style="background:#fff;color:var(--brand);box-shadow:none">申请作者入驻</button>
+          <button class="btn btn-ghost" id="copyLink">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h3>漫画人</h3>
+        <p>漫画人是专注正版漫画阅读与原创漫画创作的平台，覆盖热血、恋爱、悬疑、国风、治愈等多元品类，致力于让好故事被更多人读到。</p>
+        <p>内容由平台审核与签约作者共同维护，欢迎读者监督与反馈。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">平台介绍</a></li>
+          <li><a href="#works">热门漫画</a></li>
+          <li><a href="#creators">创作者</a></li>
+          <li><a href="#news">漫画资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>读者服务</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#join">作者入驻</a></li>
+          <li><a href="#works">题材筛选</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容与版权</h3>
+        <ul>
+          <li><a href="#faq">正版授权说明</a></li>
+          <li><a href="#faq">举报与反馈</a></li>
+          <li><a href="#news">阅读指南</a></li>
+          <li><a href="#join">合作与企划</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 漫画人 · 保留所有权利</span>
+      <span>本站内容均经授权或原创，转载请注明来源</span>
+    </div>
+  </div>
+</footer>
+
+<div class="fab" aria-label="快捷操作">
+  <button id="fabTop" aria-label="回到顶部" title="回到顶部">↑</button>
+</div>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<!-- 作者入驻弹窗 -->
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <h3 id="submitTitle">申请加入漫画人</h3>
+    <p>填写基础信息后，漫画人编辑团队会在 7 个工作日内与你联系。</p>
+    <label for="subName" style="font-size:.85rem;color:var(--muted)">作者昵称</label>
+    <input id="subName" type="text" placeholder="如：秦野">
+    <label for="subWork" style="font-size:.85rem;color:var(--muted)">作品名称</label>
+    <input id="subWork" type="text" placeholder="如：赤焰棋士">
+    <label for="subDesc" style="font-size:.85rem;color:var(--muted)">一句话简介</label>
+    <textarea id="subDesc" placeholder="用一两句话说明故事设定与看点"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" data-close>稍后再说</button>
+      <button class="btn btn-primary" id="submitConfirm">提交申请</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  // 顶部进度条
+  var bar = document.getElementById('progress');
+  function updateProgress(){
+    var h = document.documentElement;
+    var top = h.scrollTop || document.body.scrollTop;
+    var max = (h.scrollHeight - h.clientHeight) || 1;
+    bar.style.width = Math.min(100, (top / max) * 100) + '%';
+    fabTop.classList.toggle('show', top > 420);
+  }
+  window.addEventListener('scroll', updateProgress, {passive:true});
+  window.addEventListener('resize', updateProgress);
+
+  // 移动端导航折叠
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 作品筛选 + 搜索
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var works = Array.prototype.slice.call(document.querySelectorAll('#workGrid .work'));
+  var search = document.getElementById('workSearch');
+  var noResult = document.getElementById('noResult');
+  var hint = document.getElementById('searchHint');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = (search.value || '').trim().toLowerCase();
+    var shown = 0;
+    works.forEach(function(w){
+      var catOk = activeFilter === 'all' || w.dataset.cat === activeFilter;
+      var text = (w.dataset.keywords + ' ' + w.textContent).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var ok = catOk && kwOk;
+      w.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    noResult.style.display = shown ? 'none' : 'block';
+    hint.textContent = kw ? '清空' : '🔍';
+    hint.style.cursor = kw ? 'pointer' : 'default';
+  }
+
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(o){ o.setAttribute('aria-pressed','false'); });
+      c.setAttribute('aria-pressed','true');
+      activeFilter = c.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  search.addEventListener('input', applyFilter);
+  hint.addEventListener('click', function(){
+    if(search.value){
+      search.value = '';
+      applyFilter();
+      search.focus();
+    }
+  });
+
+  // 点赞与收藏
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(btn.dataset.count, 10);
+      var on = btn.classList.toggle('active');
+      n += on ? 1 : -1;
+      btn.dataset.count = n;
+      span.textContent = n;
+      showToast(on ? '感谢你的点赞，已记入作品热度' : '已取消点赞');
+    });
+  });
+
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('active');
+      btn.classList.toggle('save-on', on);
+      if(on){
+        btn.textContent = '★ 已收藏';
+        showToast('已加入漫画人书架');
+      } else {
+        btn.textContent = '☆ 收藏';
+        showToast('已从书架移除');
+      }
+    });
+  });
+
+  // FAQ 展开折叠
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? (a.scrollHeight + 'px') : '0px';
+    });
+  });
+
+  // 复制链接
+  var copyBtn = document.getElementById('copyLink');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，快分享给同好');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持一键复制，请手动复制地址栏链接');
+    }
+  });
+
+  // 入驻弹窗
+  var modal = document.getElementById('submitModal');
+  var openBtn = document.getElementById('openSubmit');
+  function openModal(){
+    modal.classList.add('show');
+    var first = modal.querySelector('input');
+    if(first) first.focus();
+  }
+  function closeModal(){ modal.classList.remove('show'); }
+  openBtn.addEventListener('click', openModal);
+  modal.querySelectorAll('[data-close]').forEach(function(b){ b.addEventListener('click', closeModal); });
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  document.getElementById('submitConfirm').addEventListener('click', function(){
+    var name = document.getElementById('subName').value.trim();
+    var work = document.getElementById('subWork').value.trim();
+    if(!name || !work){
+      showToast('请先填写作者昵称与作品名称');
+      return;
+    }
+    closeModal();
+    showToast('申请已提交，漫画人编辑将尽快联系你');
+    document.getElementById('subName').value = '';
+    document.getElementById('subWork').value = '';
+    document.getElementById('subDesc').value = '';
+  });
+
+  // 回到顶部
+  var fabTop = document.getElementById('fabTop');
+  fabTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  updateProgress();
+  applyFilter();
+})();
+</script>
+</body>
+</html>
